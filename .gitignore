@@ -3,6 +3,8 @@
 [Oo]bj/
 [Ll]og/
 [Ll]ogs/
+target/
+test-output/
 
 ## Visual Studio
 .vs/

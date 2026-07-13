@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Automation Exercise UI Automation Suite" parallel="false" thread-count="1" verbose="1">
+    <listeners>
+        <listener class-name="com.nopcommerce.listeners.SuiteListener"/>
+        <listener class-name="com.nopcommerce.listeners.TestListener"/>
+    </listeners>
+
+    <test name="Automation Exercise Regression Tests">
+        <classes>
+            <class name="com.nopcommerce.tests.HomePageTest"/>
+            <class name="com.nopcommerce.tests.SignupTest"/>
+            <class name="com.nopcommerce.tests.LoginLogoutTest"/>
+        </classes>
+    </test>
+</suite>
